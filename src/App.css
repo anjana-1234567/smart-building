@@ -1,0 +1,26 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* REMOVE LIGHT BACKGROUND */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b1220; /* DARK SAME AS LOGIN */
+}
+
+/* MAIN APP LAYOUT */
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+  overflow: auto;
+  margin-left: 220px;
+}
